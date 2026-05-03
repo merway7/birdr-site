@@ -20,7 +20,7 @@ Total bundle: under 25 KB.
 cd site
 git init && git add . && git commit -m "Birdr static site"
 git branch -M main
-git remote add origin git@github.com:YOURUSER/birdr-site.git
+git remote add origin git@github.com:merway7/birdr-site.git
 git push -u origin main
 ```
 
@@ -28,9 +28,9 @@ Then in the GitHub repo: Settings → Pages → Source: `main` / `/`
 (root) → Save.
 
 URLs become:
-- `https://YOURUSER.github.io/birdr-site/` — landing
-- `https://YOURUSER.github.io/birdr-site/privacy.html`
-- `https://YOURUSER.github.io/birdr-site/support.html`
+- `https://merway7.github.io/birdr-site/` — landing
+- `https://merway7.github.io/birdr-site/privacy.html`
+- `https://merway7.github.io/birdr-site/support.html`
 
 Add a custom domain (e.g., `birdr.app`) under Settings → Pages →
 Custom domain.
